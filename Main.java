@@ -102,7 +102,7 @@ class KDrama extends Media implements Reportable {
 public class Main {
     static String filePath = "media.csv";
 
-    // 1. 목록 출력 (기존 addNewMedia 이름 수정)
+    // 1. 목록 출력 
     public static void printCatalog(ArrayList<Media> catalog, int option) {
         System.out.println("\n=== MEDIA CATALOG ===");
         System.out.printf("%-12s %-25s %4s %6s %-20s %-15s%n", "Type", "Title", "Year", "Rate", "Info 1", "Info 2");
